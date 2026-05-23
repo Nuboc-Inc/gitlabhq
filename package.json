@@ -229,7 +229,7 @@
     "tippy.js": "^6.3.7",
     "traverse": "^0.6.7",
     "url-loader": "^4.1.1",
-    "uuid": "8.1.0",
+    "uuid": "14.0.0",
     "visibilityjs": "^1.2.4",
     "vite": "8.0.3",
     "vite-plugin-ruby": "^5.2.1",
